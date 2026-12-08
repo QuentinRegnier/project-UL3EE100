@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/21408448/Downloads/project/Brick_Color/Brick_Color.runs/synth_1'
+HD_PWD='C:/Users/21408448/Downloads/project-UL3EE100/Brick_Color/Brick_Color.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Users/21408448/Downloads/project/project_UL3EE100/project_UL3EE100.runs/synth_1/top_baxys.tcl"
+  variable script "C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.runs/synth_1/top_baxys.tcl"
   variable category "vivado_synth"
 }
 
@@ -76,40 +76,39 @@ create_project -in_memory -part xc7a35tcpg236-1
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir C:/Users/21408448/Downloads/project/project_UL3EE100/project_UL3EE100.cache/wt [current_project]
-set_property parent.project_path C:/Users/21408448/Downloads/project/project_UL3EE100/project_UL3EE100.xpr [current_project]
+set_property webtalk.parent_dir C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.cache/wt [current_project]
+set_property parent.project_path C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.xpr [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language VHDL [current_project]
-set_property board_part_repo_paths {C:/Users/21408448/AppData/Roaming/Xilinx/Vivado/2023.2/xhub/board_store/xilinx_board_store} [current_project]
-set_property board_part digilentinc.com:basys3:part0:1.2 [current_project]
-set_property ip_output_repo c:/Users/21408448/Downloads/project/project_UL3EE100/project_UL3EE100.cache/ip [current_project]
+set_property ip_output_repo c:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/ADXL362Ctrl.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/ClkAcc.vhd
-  C:/Users/21408448/Downloads/project/3EE100__TP0/3EE100_TP0/3EE100_TP0.srcs/sources_1/imports/Console_Complete/ClkDiv.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/SPI_If.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/pong_package.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/switch_mgr.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/button_mgr.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/aff_mgr_basys.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/rotary.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/ip_rotary.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/accelero_mgr.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/decor.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/pad.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/bounce.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/ball.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/brick.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/objects.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/display.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/game_mgr.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/mas_sla_mgr.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/game.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/VGA.vhd
-  C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/Top_Basys.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/ADXL362Ctrl.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/ClkAcc.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/Downloads/3EE100__TP0/3EE100_TP0/3EE100_TP0.srcs/sources_1/imports/Console_Complete/ClkDiv.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/SPI_If.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/pong_package.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/pong_package.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/switch_mgr.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/button_mgr.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/aff_mgr_basys.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/rotary.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/ip_rotary.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/accelero_mgr.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/decor.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/pad.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/bounce.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/ball.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/brick.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/objects.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/display.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/game_mgr.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/mas_sla_mgr.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/game.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/VGA.vhd
+  C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/sources_1/imports/VHDL/Top_Basys.vhd
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -120,12 +119,12 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/XDC/Console_Basys.xdc
-set_property used_in_implementation false [get_files C:/Users/21408448/Downloads/Sources_Debut_TP_2021/Sources_Debut_TP_2021/XDC/Console_Basys.xdc]
+read_xdc C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/constrs_1/imports/XDC/Console_Basys.xdc
+set_property used_in_implementation false [get_files C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/constrs_1/imports/XDC/Console_Basys.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental C:/Users/21408448/Downloads/project/project_UL3EE100/project_UL3EE100.srcs/utils_1/imports/synth_1/top_baxys.dcp
+read_checkpoint -auto_incremental -incremental C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.srcs/utils_1/imports/synth_1/top_baxys.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

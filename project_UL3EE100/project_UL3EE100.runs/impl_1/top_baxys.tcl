@@ -17,7 +17,7 @@ proc create_report { reportName command } {
   }
 }
 namespace eval ::optrace {
-  variable script "C:/Users/21408448/Downloads/project/project_UL3EE100/project_UL3EE100.runs/impl_1/top_baxys.tcl"
+  variable script "C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.runs/impl_1/top_baxys.tcl"
   variable category "vivado_impl"
 }
 
@@ -124,9 +124,10 @@ set ACTIVE_STEP write_bitstream
 set rc [catch {
   create_msg_db write_bitstream.pb
   set_param chipscope.maxJobs 7
+  set_param xicom.use_bs_reader 1
   set_param runs.launchOptions { -jobs 14  }
   open_checkpoint top_baxys_routed.dcp
-  set_property webtalk.parent_dir C:/Users/21408448/Downloads/project/project_UL3EE100/project_UL3EE100.cache/wt [current_project]
+  set_property webtalk.parent_dir C:/Users/21408448/Downloads/project-UL3EE100/project_UL3EE100/project_UL3EE100.cache/wt [current_project]
 set_property TOP top_baxys [current_fileset]
 OPTRACE "read constraints: write_bitstream" START { }
 OPTRACE "read constraints: write_bitstream" END { }

@@ -341,7 +341,7 @@ pause_rqt <= own_press;
 -----------------------------------------------------------------------------------
 
 
-	-- CONTROLEUR VGA
+--	-- CONTROLEUR VGA
 	vga_ctrl: entity work.VGA
             port map (
                 clk25     => clk25,        -- Horloge 25 MHz
@@ -365,7 +365,7 @@ VGA_blue(2 downto 0) <= "000";
 
 -----------------------------------------------------------------------------------
 
-    -- CONTROLEUR VGA 4 bits
+   --  CONTROLEUR VGA 4 bits
 --    vga_ctrl: entity work.VGA_4bits
 --            port map (
 --                clk25     => clk25,        -- Horloge 25 MHz
@@ -384,12 +384,12 @@ VGA_blue(2 downto 0) <= "000";
 --                ypos      => ypos);        -- Coordonnee Y du Pixel Courant
 
 
-    -- INSTANCIATION MODULE DE GENERATION DE COULEURS VARIABLES
+   --  INSTANCIATION MODULE DE GENERATION DE COULEURS VARIABLES
 --    ColorGen:   entity work.Moving_Colors
 --                port map(
 --                    Clk100      => clk100,  -- Horloge 100 Mhz
 --                    Reset       => reset, -- Reset Asynchrone
---                   RED_OUT     => variable_red,     -- Consigne Couleur Rouge
+--                    RED_OUT     => variable_red,     -- Consigne Couleur Rouge
 --                    GREEN_OUT   => variable_green,   -- Consigne Couleur Verte
 --                    BLUE_OUT    => variable_blue     -- Consigne Couleur Bleue
 --                );

@@ -32,33 +32,12 @@ signal Reset_N: std_logic;                          -- Reset Actif Bas
 begin
 
     Reset_N <= not Reset; -- Reset Actif au Niveau Bas
-
-    -- Diviseur Horloge 100 MHz --> 25 Mhz
-    Diviseur:   entity work.ClkDiv
-                port map(
-                    clk100 => Clk100,   -- Horloge 100 Mhz
-                    reset => Reset_N,   -- Reset Asynchrone
-                    clk25 => Clk25      -- Horloge 25 MHz
-                );
-
-
-    -- Contrôleur VGA 4 Bits
-    VGA:        entity work.VGA_4bits
-                port map(
-                    clk25 => Clk25,         -- Horloge
-                    reset => Reset_N,       -- Reset Asynchrone
-                    r => Red,               -- Commande de Couleur Rouge
-                    g => Green,             -- Commande de Couleur Verte
-                    b => Blue,              -- Commande de Couleur Bleue
-                    red => VGA_Red,         -- Affichage Couleur Rouge vers Ecran VGA
-                    green => VGA_Green,     -- Affichage Couleur Verte vers Ecran VGA
-                    blue => VGA_Blue,       -- Affichage Couleur Bleue vers Ecran VGA
-                    hsync => HSync,         -- Synchro Ligne
-                    vsync => VSync,         -- Synchro Trame
-                    visible => open,        -- Partie Visible de l'Image
-                    endframe => open,       -- Dernier Pixel Visible d'une Trame
-                    xpos => open,           -- Coordonnée X du Pixel Courant
-                    ypos => open            -- Coordonnee Y du Pixel Courant
-                );
+                
+    Colour_generator :  entity work.Color_generator
+                        port map(
+                            Clk100,Reset_N,
+                            VGA_Red, VGA_Green, VGA_Blue,
+                            HSync, VSync
+                        );
 
 end Behavioral;

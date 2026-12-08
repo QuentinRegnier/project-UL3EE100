@@ -35,7 +35,7 @@ entity Color_generator is
 port(
     Clk100, Reset : in std_logic;
     VGA_Red, VGA_Green, VGA_Blue : out std_logic_vector(3 downto 0);
-    Hsync, Vsync : out std_logic
+    HSync, VSync : out std_logic
 );
 end Color_generator;
 

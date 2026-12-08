@@ -47,12 +47,12 @@ signal CPT_Red, CPT_Green, CPT_Blue : unsigned(4 downto 0);
 begin
 
     process(Clk100, Reset)
-    variable CPT_20Hz : unsigned(2 downto 0) := "000";
+    variable CPT_20Hz : unsigned(21 downto 0) := (others => '0');
     begin
         -- Reset Asynchrone
         if Reset = '0' then 
             
-            CPT_20Hz := "000"; clk_int <= '0';
+            CPT_20Hz := (others => '0'); clk_int <= '0';
         
         -- Sinon Test Front d'Horloge
         elsif rising_edge(clk100) then
@@ -60,10 +60,10 @@ begin
             CPT_20Hz := CPT_20Hz + 1;
                       
             -- Si la Valeur Limite Est Atteinte
-            if CPT_20Hz = "100" then
+            if CPT_20Hz = to_unsigned(2500000, 22) then
                      
                 -- RAZ Compteur et Changement Etat Horloge 20 Hz (pour les test 10MHz)
-                CPT_20Hz := "000";
+                CPT_20Hz := (others => '0');
                 clk_int <= not clk_int;
             end if;
 	   end if;
